@@ -1,16 +1,13 @@
-## Hi there 👋
+```bash
+$ whoami
+> john_doe — security researcher & python dev
 
-<!--
-**zAstrvl/zAstrvl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+$ cat interests.txt
+> ethical hacking | ctf | open source | coffee ☕
 
-Here are some ideas to get you started:
+$ ls ./skills/
+> python  bash  linux  networking  dns  docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+$ ./contact.sh
+> twitter: @johndoe | email: john@example.com
+```
